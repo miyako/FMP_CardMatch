@@ -1,0 +1,358 @@
+[
+    {
+        "name": "Memory",
+        "columns": [
+            {
+                "name": "難易度No"
+            },
+            {
+                "name": "_1"
+            },
+            {
+                "name": "現在のNo"
+            },
+            {
+                "name": "c済"
+            },
+            {
+                "name": "g_flg_回数"
+            },
+            {
+                "name": "start_time"
+            },
+            {
+                "name": "elapsed_sec_E"
+            },
+            {
+                "name": "elapsed_sec_N"
+            },
+            {
+                "name": "elapsed_sec_H"
+            },
+            {
+                "name": "Log"
+            },
+            {
+                "name": "経過秒数表示"
+            },
+            {
+                "name": "g_画面の向き"
+            },
+            {
+                "name": "PK"
+            },
+            {
+                "name": "g_flg_timer"
+            }
+        ],
+        "values": [
+            {
+                "難易度No": "1",
+                "_1": "1",
+                "start_time": "14:28:13",
+                "elapsed_sec_E": "0:00:17",
+                "経過秒数表示": "0:00",
+                "PK": "26E976ED-2DEE-EA4F-B966-CC3822558796"
+            },
+            {
+                "難易度No": "2",
+                "_1": "1",
+                "経過秒数表示": "0:00:00",
+                "PK": "112AA5BC-F8F7-FB40-BA44-B933E87A8150"
+            },
+            {
+                "難易度No": "3",
+                "_1": "1",
+                "start_time": "14:27:35",
+                "経過秒数表示": "0:00",
+                "PK": "4253BA8D-DE64-EC4C-B9FE-427D23B216FB"
+            }
+        ]
+    },
+    {
+        "name": "Choice",
+        "columns": [
+            {
+                "name": "PK"
+            },
+            {
+                "name": "obj_picture"
+            },
+            {
+                "name": "flg_push"
+            },
+            {
+                "name": "flg_済"
+            },
+            {
+                "name": "FK_CardMaster|マスタNo"
+            },
+            {
+                "name": "_1"
+            },
+            {
+                "name": "FK_Memory|難易度No"
+            },
+            {
+                "name": "ソートNo"
+            },
+            {
+                "name": "g_message"
+            }
+        ],
+        "values": [
+            {
+                "PK": "BAB27064-6871-4F40-82AA-EFB27AA64922",
+                "obj_picture": "3C",
+                "FK_CardMaster|マスタNo": "1",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2\n1",
+                "ソートNo": "6"
+            },
+            {
+                "PK": "4BDC3626-56AB-B346-969D-D3EF7A8756C9",
+                "obj_picture": "3C",
+                "FK_CardMaster|マスタNo": "1",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2\n1",
+                "ソートNo": "11"
+            },
+            {
+                "PK": "C086283A-5477-2F49-A41D-951EB88ABFE2",
+                "obj_picture": "3D",
+                "FK_CardMaster|マスタNo": "2",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2\n1",
+                "ソートNo": "5"
+            },
+            {
+                "PK": "5AD972DB-28B2-044D-94C5-EE9CE42D9619",
+                "obj_picture": "3D",
+                "FK_CardMaster|マスタNo": "2",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2\n1",
+                "ソートNo": "18"
+            },
+            {
+                "PK": "5235DBF0-95F6-B245-895F-89AF11A33D69",
+                "obj_picture": "3E",
+                "FK_CardMaster|マスタNo": "3",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3",
+                "ソートNo": "5"
+            },
+            {
+                "PK": "FD2A384F-7A2D-3A41-91DB-81625ECF3824",
+                "obj_picture": "3E",
+                "FK_CardMaster|マスタNo": "3",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3",
+                "ソートNo": "12"
+            },
+            {
+                "PK": "EB50BADD-A027-484C-B0C2-C9671735CD17",
+                "obj_picture": "3F",
+                "FK_CardMaster|マスタNo": "4",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n1",
+                "ソートNo": "4"
+            },
+            {
+                "PK": "D58782AD-B0F0-7648-9E7B-3891E41A01E5",
+                "obj_picture": "3F",
+                "FK_CardMaster|マスタNo": "4",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n1",
+                "ソートNo": "8"
+            },
+            {
+                "PK": "564B78FF-31DE-5C4E-A17E-E22366BE33D0",
+                "obj_picture": "40",
+                "FK_CardMaster|マスタNo": "5",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2",
+                "ソートNo": "7"
+            },
+            {
+                "PK": "ABA24A83-F0ED-364A-90CC-E70AB3673DCF",
+                "obj_picture": "40",
+                "FK_CardMaster|マスタNo": "5",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2",
+                "ソートNo": "11"
+            },
+            {
+                "PK": "0A6470D4-8940-4E4F-BAF6-D98C6851F5A6",
+                "obj_picture": "41",
+                "FK_CardMaster|マスタNo": "6",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2",
+                "ソートNo": "4"
+            },
+            {
+                "PK": "7500057B-940F-BA44-A0CA-3D79AEF6D971",
+                "obj_picture": "41",
+                "FK_CardMaster|マスタNo": "6",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2",
+                "ソートNo": "15"
+            },
+            {
+                "PK": "4EFFEDCA-A7B5-D249-AFBC-BE9BE62719D4",
+                "obj_picture": "42",
+                "FK_CardMaster|マスタNo": "7",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2",
+                "ソートNo": "18"
+            },
+            {
+                "PK": "8D2EBB8F-3C39-A240-B845-EC749CE1706D",
+                "obj_picture": "42",
+                "FK_CardMaster|マスタNo": "7",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3\n2",
+                "ソートNo": "2"
+            },
+            {
+                "PK": "33AA3A15-2340-E140-836C-3621FEBE5AB3",
+                "obj_picture": "43",
+                "FK_CardMaster|マスタNo": "8",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3",
+                "ソートNo": "9"
+            },
+            {
+                "PK": "91140C32-BC61-FA44-874C-DD8A5797FE15",
+                "obj_picture": "43",
+                "FK_CardMaster|マスタNo": "8",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3",
+                "ソートNo": "7"
+            },
+            {
+                "PK": "70058AC8-EE02-354C-A10A-C069EE9FDEDD",
+                "obj_picture": "44",
+                "FK_CardMaster|マスタNo": "9",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3",
+                "ソートNo": "8"
+            },
+            {
+                "PK": "924489B6-15AC-5046-835F-D719A193E3A9",
+                "obj_picture": "44",
+                "FK_CardMaster|マスタNo": "9",
+                "_1": "1",
+                "FK_Memory|難易度No": "\n3",
+                "ソートNo": "8"
+            }
+        ]
+    },
+    {
+        "name": "CardMaster",
+        "columns": [
+            {
+                "name": "FK_Memory|難易度No"
+            },
+            {
+                "name": "マスタNo"
+            },
+            {
+                "name": "obj_picture"
+            },
+            {
+                "name": "flg_easy"
+            },
+            {
+                "name": "flg_normal"
+            },
+            {
+                "name": "flg_hard"
+            },
+            {
+                "name": "s_easy"
+            },
+            {
+                "name": "s_normal"
+            },
+            {
+                "name": "s_hard"
+            },
+            {
+                "name": "PK"
+            }
+        ],
+        "values": [
+            {
+                "FK_Memory|難易度No": "\n3\n2\n1",
+                "マスタNo": "1",
+                "obj_picture": "2F",
+                "flg_easy": "1",
+                "flg_normal": "1",
+                "flg_hard": "1",
+                "PK": "08AF984D-D76D-5940-A0E2-BA4E39825C37"
+            },
+            {
+                "FK_Memory|難易度No": "\n3\n2\n1",
+                "マスタNo": "2",
+                "obj_picture": "30",
+                "flg_easy": "1",
+                "flg_normal": "1",
+                "flg_hard": "1",
+                "PK": "288A4802-1DF5-594A-835F-30F13C30A766"
+            },
+            {
+                "FK_Memory|難易度No": "\n3",
+                "マスタNo": "3",
+                "obj_picture": "31",
+                "flg_hard": "1",
+                "PK": "430C7D90-8BD4-A148-B323-D9120CB52848"
+            },
+            {
+                "FK_Memory|難易度No": "\n3\n1",
+                "マスタNo": "4",
+                "obj_picture": "32",
+                "flg_easy": "1",
+                "flg_hard": "1",
+                "PK": "4A232522-5ED8-124A-9C11-CB7AC482EC85"
+            },
+            {
+                "FK_Memory|難易度No": "\n3\n2",
+                "マスタNo": "5",
+                "obj_picture": "33",
+                "flg_normal": "1",
+                "flg_hard": "1",
+                "PK": "DF6D8A48-1915-7544-8B87-873E3A9011B1"
+            },
+            {
+                "FK_Memory|難易度No": "\n3\n2",
+                "マスタNo": "6",
+                "obj_picture": "34",
+                "flg_normal": "1",
+                "flg_hard": "1",
+                "PK": "2756225C-1099-724C-8D18-284A73523D04"
+            },
+            {
+                "FK_Memory|難易度No": "\n3\n2",
+                "マスタNo": "7",
+                "obj_picture": "35",
+                "flg_normal": "1",
+                "flg_hard": "1",
+                "PK": "D50F8030-7CD4-FD4A-9F0B-6F40D0726DF1"
+            },
+            {
+                "FK_Memory|難易度No": "\n3",
+                "マスタNo": "8",
+                "obj_picture": "36",
+                "flg_hard": "1",
+                "PK": "AEE3AE76-9A1E-6543-A71D-2183B944D073"
+            },
+            {
+                "FK_Memory|難易度No": "\n3",
+                "マスタNo": "9",
+                "obj_picture": "37",
+                "flg_hard": "1",
+                "PK": "F883FD95-DDD4-C94F-924C-29101A03F7D2"
+            }
+        ]
+    }
+]

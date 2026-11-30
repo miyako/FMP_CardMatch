@@ -1,0 +1,909 @@
+{
+ "$4d": {
+  "version": "1",
+  "kind": "form"
+ },
+ "windowSizingX": "fixed",
+ "windowSizingY": "fixed",
+ "windowMinWidth": 760,
+ "windowMinHeight": 620,
+ "windowMaxWidth": 760,
+ "windowMaxHeight": 620,
+ "rightMargin": 0,
+ "bottomMargin": 0,
+ "events": [
+  "onLoad",
+  "onUnload",
+  "onTimer"
+ ],
+ "windowTitle": "絵あわせ",
+ "destination": "detailScreen",
+ "method": "method.4dm",
+ "pages": [
+  {
+   "objects": {
+    "bgRect": {
+     "type": "rectangle",
+     "top": 0,
+     "left": 0,
+     "width": 760,
+     "height": 620,
+     "fill": "#FBFAF2",
+     "stroke": "#FBFAF2",
+     "sizingX": "grow",
+     "sizingY": "grow"
+    },
+    "logo": {
+     "type": "picture",
+     "picture": "/RESOURCES/Images/logo.png",
+     "pictureFormat": "scaled",
+     "top": 16,
+     "left": 20,
+     "width": 180,
+     "height": 56
+    },
+    "timerText": {
+     "type": "input",
+     "dataSource": "Form.timerText",
+     "dataSourceTypeHint": "text",
+     "enterable": false,
+     "focusable": false,
+     "borderStyle": "none",
+     "top": 24,
+     "left": 620,
+     "width": 120,
+     "height": 40,
+     "fontSize": 26,
+     "fontWeight": "bold",
+     "textAlign": "right",
+     "stroke": "#4A4034"
+    },
+    "messageText": {
+     "type": "input",
+     "dataSource": "Form.messageText",
+     "dataSourceTypeHint": "text",
+     "enterable": false,
+     "focusable": false,
+     "borderStyle": "none",
+     "top": 28,
+     "left": 230,
+     "width": 380,
+     "height": 32,
+     "fontSize": 18,
+     "textAlign": "center",
+     "stroke": "#C0392B"
+    },
+    "btnBack": {
+     "type": "button",
+     "text": "もどる",
+     "style": "flat",
+     "top": 566,
+     "left": 20,
+     "width": 120,
+     "height": 40,
+     "fontSize": 15,
+     "method": "ObjectMethods/btnBack.4dm",
+     "events": [
+      "onClick"
+     ]
+    },
+    "btnRestart": {
+     "type": "button",
+     "text": "はじめから",
+     "style": "flat",
+     "top": 566,
+     "left": 620,
+     "width": 120,
+     "height": 40,
+     "fontSize": 15,
+     "method": "ObjectMethods/btnRestart.4dm",
+     "events": [
+      "onClick"
+     ]
+    }
+   }
+  },
+  {
+   "objects": {
+    "cardBg1": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 205,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card1": {
+     "type": "input",
+     "dataSource": "Form.card1",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 205,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg2": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 325,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card2": {
+     "type": "input",
+     "dataSource": "Form.card2",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 325,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg3": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 445,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card3": {
+     "type": "input",
+     "dataSource": "Form.card3",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 445,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg4": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 205,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card4": {
+     "type": "input",
+     "dataSource": "Form.card4",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 205,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg5": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 325,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card5": {
+     "type": "input",
+     "dataSource": "Form.card5",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 325,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg6": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 445,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card6": {
+     "type": "input",
+     "dataSource": "Form.card6",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 445,
+     "width": 110,
+     "height": 92
+    },
+    "grid1": {
+     "type": "buttonGrid",
+     "top": 120,
+     "left": 205,
+     "width": 350,
+     "height": 194,
+     "rowCount": 2,
+     "columnCount": 3,
+     "dataSource": "Form.gridCell",
+     "method": "ObjectMethods/grid.4dm",
+     "events": [
+      "onClick"
+     ]
+    }
+   }
+  },
+  {
+   "objects": {
+    "cardBg1": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 85,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card1": {
+     "type": "input",
+     "dataSource": "Form.card1",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 85,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg2": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 205,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card2": {
+     "type": "input",
+     "dataSource": "Form.card2",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 205,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg3": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 325,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card3": {
+     "type": "input",
+     "dataSource": "Form.card3",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 325,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg4": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 445,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card4": {
+     "type": "input",
+     "dataSource": "Form.card4",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 445,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg5": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 565,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card5": {
+     "type": "input",
+     "dataSource": "Form.card5",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 565,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg6": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 85,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card6": {
+     "type": "input",
+     "dataSource": "Form.card6",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 85,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg7": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 205,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card7": {
+     "type": "input",
+     "dataSource": "Form.card7",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 205,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg8": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 325,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card8": {
+     "type": "input",
+     "dataSource": "Form.card8",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 325,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg9": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 445,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card9": {
+     "type": "input",
+     "dataSource": "Form.card9",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 445,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg10": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 565,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card10": {
+     "type": "input",
+     "dataSource": "Form.card10",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 565,
+     "width": 110,
+     "height": 92
+    },
+    "grid2": {
+     "type": "buttonGrid",
+     "top": 120,
+     "left": 85,
+     "width": 590,
+     "height": 194,
+     "rowCount": 2,
+     "columnCount": 5,
+     "dataSource": "Form.gridCell",
+     "method": "ObjectMethods/grid.4dm",
+     "events": [
+      "onClick"
+     ]
+    }
+   }
+  },
+  {
+   "objects": {
+    "cardBg1": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 25,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card1": {
+     "type": "input",
+     "dataSource": "Form.card1",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 25,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg2": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 145,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card2": {
+     "type": "input",
+     "dataSource": "Form.card2",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 145,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg3": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 265,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card3": {
+     "type": "input",
+     "dataSource": "Form.card3",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 265,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg4": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 385,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card4": {
+     "type": "input",
+     "dataSource": "Form.card4",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 385,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg5": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 505,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card5": {
+     "type": "input",
+     "dataSource": "Form.card5",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 505,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg6": {
+     "type": "rectangle",
+     "top": 120,
+     "left": 625,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card6": {
+     "type": "input",
+     "dataSource": "Form.card6",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 625,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg7": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 25,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card7": {
+     "type": "input",
+     "dataSource": "Form.card7",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 25,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg8": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 145,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card8": {
+     "type": "input",
+     "dataSource": "Form.card8",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 145,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg9": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 265,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card9": {
+     "type": "input",
+     "dataSource": "Form.card9",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 265,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg10": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 385,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card10": {
+     "type": "input",
+     "dataSource": "Form.card10",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 385,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg11": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 505,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card11": {
+     "type": "input",
+     "dataSource": "Form.card11",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 505,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg12": {
+     "type": "rectangle",
+     "top": 222,
+     "left": 625,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card12": {
+     "type": "input",
+     "dataSource": "Form.card12",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 222,
+     "left": 625,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg13": {
+     "type": "rectangle",
+     "top": 324,
+     "left": 25,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card13": {
+     "type": "input",
+     "dataSource": "Form.card13",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 324,
+     "left": 25,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg14": {
+     "type": "rectangle",
+     "top": 324,
+     "left": 145,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card14": {
+     "type": "input",
+     "dataSource": "Form.card14",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 324,
+     "left": 145,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg15": {
+     "type": "rectangle",
+     "top": 324,
+     "left": 265,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card15": {
+     "type": "input",
+     "dataSource": "Form.card15",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 324,
+     "left": 265,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg16": {
+     "type": "rectangle",
+     "top": 324,
+     "left": 385,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card16": {
+     "type": "input",
+     "dataSource": "Form.card16",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 324,
+     "left": 385,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg17": {
+     "type": "rectangle",
+     "top": 324,
+     "left": 505,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card17": {
+     "type": "input",
+     "dataSource": "Form.card17",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 324,
+     "left": 505,
+     "width": 110,
+     "height": 92
+    },
+    "cardBg18": {
+     "type": "rectangle",
+     "top": 324,
+     "left": 625,
+     "width": 110,
+     "height": 92,
+     "fill": "#FEFEFE",
+     "stroke": "#D8D2C0",
+     "borderRadius": 8
+    },
+    "card18": {
+     "type": "input",
+     "dataSource": "Form.card18",
+     "dataSourceTypeHint": "picture",
+     "enterable": false,
+     "focusable": false,
+     "pictureFormat": "proportionalCenter",
+     "top": 324,
+     "left": 625,
+     "width": 110,
+     "height": 92
+    },
+    "grid3": {
+     "type": "buttonGrid",
+     "top": 120,
+     "left": 25,
+     "width": 710,
+     "height": 296,
+     "rowCount": 3,
+     "columnCount": 6,
+     "dataSource": "Form.gridCell",
+     "method": "ObjectMethods/grid.4dm",
+     "events": [
+      "onClick"
+     ]
+    }
+   }
+  }
+ ]
+}

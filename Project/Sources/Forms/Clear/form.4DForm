@@ -1,0 +1,92 @@
+{
+ "$4d": {
+  "version": "1",
+  "kind": "form"
+ },
+ "windowSizingX": "fixed",
+ "windowSizingY": "fixed",
+ "windowMinWidth": 420,
+ "windowMinHeight": 280,
+ "windowMaxWidth": 420,
+ "windowMaxHeight": 280,
+ "rightMargin": 0,
+ "bottomMargin": 0,
+ "events": [],
+ "windowTitle": "クリア",
+ "destination": "detailScreen",
+ "method": "method.4dm",
+ "pages": [
+  {
+   "objects": {}
+  },
+  {
+   "objects": {
+    "bgRect": {
+     "type": "rectangle",
+     "top": 0,
+     "left": 0,
+     "width": 420,
+     "height": 280,
+     "fill": "#FBFAF2",
+     "stroke": "#FBFAF2"
+    },
+    "clearText": {
+     "type": "text",
+     "text": "クリア！",
+     "top": 28,
+     "left": 60,
+     "width": 300,
+     "height": 44,
+     "fontSize": 28,
+     "fontWeight": "bold",
+     "textAlign": "center",
+     "stroke": "#4A4034"
+    },
+    "timeText": {
+     "type": "input",
+     "dataSource": "Form.clearTime",
+     "dataSourceTypeHint": "text",
+     "enterable": false,
+     "focusable": false,
+     "borderStyle": "none",
+     "top": 84,
+     "left": 60,
+     "width": 300,
+     "height": 56,
+     "fontSize": 44,
+     "fontWeight": "bold",
+     "textAlign": "center",
+     "stroke": "#4A4034"
+    },
+    "bestText": {
+     "type": "input",
+     "dataSource": "Form.bestMessage",
+     "dataSourceTypeHint": "text",
+     "enterable": false,
+     "focusable": false,
+     "borderStyle": "none",
+     "top": 156,
+     "left": 40,
+     "width": 340,
+     "height": 28,
+     "fontSize": 15,
+     "textAlign": "center",
+     "stroke": "#8A8070"
+    },
+    "btnOK": {
+     "type": "button",
+     "text": "OK",
+     "style": "flat",
+     "defaultButton": true,
+     "action": "accept",
+     "top": 204,
+     "left": 140,
+     "width": 140,
+     "height": 44,
+     "fontSize": 18,
+     "fontWeight": "bold"
+    }
+   }
+  }
+ ]
+}

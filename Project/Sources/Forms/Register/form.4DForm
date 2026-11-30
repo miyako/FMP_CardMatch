@@ -1,0 +1,117 @@
+{
+ "$4d": {
+  "version": "1",
+  "kind": "form"
+ },
+ "windowSizingX": "fixed",
+ "windowSizingY": "fixed",
+ "windowMinWidth": 560,
+ "windowMinHeight": 430,
+ "windowMaxWidth": 560,
+ "windowMaxHeight": 430,
+ "rightMargin": 0,
+ "bottomMargin": 0,
+ "events": [
+  "onLoad"
+ ],
+ "windowTitle": "カードの絵柄登録",
+ "destination": "detailScreen",
+ "method": "method.4dm",
+ "pages": [
+  {
+   "objects": {}
+  },
+  {
+   "objects": {
+    "bgRect": {
+     "type": "rectangle",
+     "top": 0,
+     "left": 0,
+     "width": 560,
+     "height": 430,
+     "fill": "#FBFAF2",
+     "stroke": "#FBFAF2"
+    },
+    "titleText": {
+     "type": "text",
+     "text": "カードの絵柄登録",
+     "top": 20,
+     "left": 40,
+     "width": 480,
+     "height": 32,
+     "fontSize": 20,
+     "fontWeight": "bold",
+     "stroke": "#4A4034"
+    },
+    "lblCard": {
+     "type": "text",
+     "text": "カード",
+     "top": 76,
+     "left": 40,
+     "width": 70,
+     "height": 24,
+     "fontSize": 14,
+     "textAlign": "right",
+     "stroke": "#4A4034"
+    },
+    "cardDrop": {
+     "type": "dropdown",
+     "dataSource": "Form.cardDrop",
+     "dataSourceTypeHint": "object",
+     "top": 74,
+     "left": 120,
+     "width": 160,
+     "height": 26,
+     "events": []
+    },
+    "regPicture": {
+     "type": "input",
+     "dataSource": "Form.regPicture",
+     "dataSourceTypeHint": "picture",
+     "pictureFormat": "proportionalCenter",
+     "top": 120,
+     "left": 120,
+     "width": 200,
+     "height": 200
+    },
+    "hintText": {
+     "type": "text",
+     "text": "絵柄の上で右クリック→「読み込む…」で画像を選択",
+     "top": 330,
+     "left": 60,
+     "width": 460,
+     "height": 22,
+     "fontSize": 12,
+     "stroke": "#8A8070"
+    },
+    "btnSave": {
+     "type": "button",
+     "text": "ほぞんする",
+     "style": "flat",
+     "defaultButton": true,
+     "top": 340,
+     "left": 340,
+     "width": 140,
+     "height": 36,
+     "fontSize": 14,
+     "fontWeight": "bold",
+     "method": "ObjectMethods/btnSave.4dm",
+     "events": [
+      "onClick"
+     ]
+    },
+    "btnClose": {
+     "type": "button",
+     "text": "とじる",
+     "style": "flat",
+     "action": "accept",
+     "top": 388,
+     "left": 440,
+     "width": 100,
+     "height": 32,
+     "fontSize": 13
+    }
+   }
+  }
+ ]
+}

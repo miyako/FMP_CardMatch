@@ -1,0 +1,132 @@
+{
+ "$4d": {
+  "version": "1",
+  "kind": "form"
+ },
+ "windowSizingX": "fixed",
+ "windowSizingY": "fixed",
+ "windowMinWidth": 760,
+ "windowMinHeight": 600,
+ "windowMaxWidth": 760,
+ "windowMaxHeight": 600,
+ "rightMargin": 0,
+ "bottomMargin": 0,
+ "events": [
+  "onLoad"
+ ],
+ "windowTitle": "memory 絵あわせ",
+ "destination": "detailScreen",
+ "method": "method.4dm",
+ "pages": [
+  {
+   "objects": {}
+  },
+  {
+   "objects": {
+    "bgRect": {
+     "type": "rectangle",
+     "top": 0,
+     "left": 0,
+     "width": 760,
+     "height": 600,
+     "fill": "#FBFAF2",
+     "stroke": "#FBFAF2",
+     "sizingX": "grow",
+     "sizingY": "grow"
+    },
+    "logo": {
+     "type": "picture",
+     "picture": "/RESOURCES/Images/logo.png",
+     "pictureFormat": "scaled",
+     "top": 24,
+     "left": 230,
+     "width": 300,
+     "height": 94
+    },
+    "titleArt": {
+     "type": "picture",
+     "picture": "/RESOURCES/Images/title.png",
+     "pictureFormat": "scaled",
+     "top": 140,
+     "left": 220,
+     "width": 320,
+     "height": 266
+    },
+    "bestText": {
+     "type": "input",
+     "dataSource": "Form.bestText",
+     "dataSourceTypeHint": "text",
+     "enterable": false,
+     "focusable": false,
+     "borderStyle": "none",
+     "top": 540,
+     "left": 40,
+     "width": 680,
+     "height": 24,
+     "fontSize": 13,
+     "textAlign": "center",
+     "stroke": "#8A8070"
+    },
+    "btnEasy": {
+     "type": "button",
+     "text": "EASY",
+     "style": "flat",
+     "top": 430,
+     "left": 40,
+     "width": 200,
+     "height": 72,
+     "fontSize": 24,
+     "fontWeight": "bold",
+     "method": "ObjectMethods/btnEasy.4dm",
+     "events": [
+      "onClick"
+     ]
+    },
+    "btnNormal": {
+     "type": "button",
+     "text": "NORMAL",
+     "style": "flat",
+     "top": 430,
+     "left": 280,
+     "width": 200,
+     "height": 72,
+     "fontSize": 24,
+     "fontWeight": "bold",
+     "method": "ObjectMethods/btnNormal.4dm",
+     "events": [
+      "onClick"
+     ]
+    },
+    "btnHard": {
+     "type": "button",
+     "text": "HARD",
+     "style": "flat",
+     "top": 430,
+     "left": 520,
+     "width": 200,
+     "height": 72,
+     "fontSize": 24,
+     "fontWeight": "bold",
+     "method": "ObjectMethods/btnHard.4dm",
+     "events": [
+      "onClick"
+     ]
+    },
+    "btnRegister": {
+     "type": "button",
+     "text": "カードの絵柄登録",
+     "style": "flat",
+     "top": 24,
+     "left": 560,
+     "width": 180,
+     "height": 32,
+     "fontSize": 13,
+     "method": "ObjectMethods/btnRegister.4dm",
+     "events": [
+      "onClick"
+     ]
+    }
+   }
+  }
+ ]
+}
