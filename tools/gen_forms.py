@@ -55,6 +55,10 @@ def base_form(title, w, h, events, page_objects):
         "events": events,
         "windowTitle": title,
         "destination": "detailScreen",
+        # light-only design: without this pin the form follows the system
+        # appearance and native widgets (buttons, dropdowns, uncoloured text)
+        # render dark-appearance on top of the light fills on a dark desktop
+        "colorScheme": "light",
         "method": "method.4dm",
         "pages": [{"objects": {}}, {"objects": page_objects}],
     }
@@ -191,6 +195,8 @@ game_form = {
     "events": ["onLoad", "onUnload", "onTimer"],
     "windowTitle": "絵あわせ",
     "destination": "detailScreen",
+    # light-only design: see the note in base_form()
+    "colorScheme": "light",
     "method": "method.4dm",
     "pages": [
         {"objects": game_shared},  # page 0: shared chrome, shown on every page

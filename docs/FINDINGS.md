@@ -36,6 +36,14 @@ Everything below was observed on this port, on macOS (dark mode), with
   into form pages** and switch with `FORM GOTO PAGE` (which works fine in
   On Load). This is also the more idiomatic 4D pattern for per-difficulty
   layouts.
+- **Pin `colorScheme: "light"` on every form of a light-only design.** The
+  first dark-mode desktop run showed dark system buttons (and dark default
+  text) sitting on the hardcoded cream fills: with the form-level
+  `colorScheme` unset the form follows the system appearance, so native
+  widgets style themselves for dark mode on top of the light design. With
+  `"colorScheme": "light"` on all four forms the same buttons render as
+  light faces with dark labels (Start button band: 38k dark px → 2.3k,
+  measured on captures before/after).
 - **`cornerStyle` / `borderStyle` / `lineWidth` / `cornerRadius` are not
   rectangle JSON keys** — the documented key is `borderRadius` (plus
   `strokeWidth`). The schema tolerated the invented keys; the runtime did

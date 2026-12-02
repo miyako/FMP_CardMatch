@@ -16,6 +16,7 @@
  ],
  "windowTitle": "カードの絵柄登録",
  "destination": "detailScreen",
+ "colorScheme": "light",
  "method": "method.4dm",
  "pages": [
   {

@@ -16,6 +16,7 @@
  ],
  "windowTitle": "memory 絵あわせ",
  "destination": "detailScreen",
+ "colorScheme": "light",
  "method": "method.4dm",
  "pages": [
   {
